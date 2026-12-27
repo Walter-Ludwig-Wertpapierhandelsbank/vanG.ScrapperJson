@@ -7772,151 +7772,151 @@
       "$oid": "9e07f03aaccb750db821a623"
     },
     "Datum": "27.11.2026",
-    "Preis": 145.887,
-    "Performance": 54.31898959126682
+    "Preis": 147.19,
+    "Performance": 55.697300499280686
   },
   {
     "_id": {
       "$oid": "a7aaa340103c7ca4e2c28899"
     },
     "Datum": "30.11.2026",
-    "Preis": 148.881,
-    "Performance": 57.486037065244986
+    "Preis": 149.142,
+    "Performance": 57.76212236608276
   },
   {
     "_id": {
       "$oid": "f9bb44057b145f0fe9f2684b"
     },
     "Datum": "01.12.2026",
-    "Preis": 149.589,
-    "Performance": 58.23495811119573
+    "Preis": 150.119,
+    "Performance": 58.7955910975713
   },
   {
     "_id": {
       "$oid": "7bcc655573828c30c6ecf69a"
     },
     "Datum": "02.12.2026",
-    "Preis": 151.432,
-    "Performance": 60.18447998646017
+    "Preis": 151.72,
+    "Performance": 60.48912583566049
   },
   {
     "_id": {
       "$oid": "e5e1f0f2c6e3deee34283836"
     },
     "Datum": "03.12.2026",
-    "Preis": 153.594,
-    "Performance": 62.471439451637465
+    "Preis": 154.463,
+    "Performance": 63.39066598967589
   },
   {
     "_id": {
       "$oid": "859850ed132d4bfac9e5e740"
     },
     "Datum": "04.12.2026",
-    "Preis": 154.877,
-    "Performance": 63.82859439790134
+    "Preis": 154.023,
+    "Performance": 62.925234831175416
   },
   {
     "_id": {
       "$oid": "c5bbf37d52d6e1ca7bd46e3a"
     },
     "Datum": "07.12.2026",
-    "Preis": 154.041,
-    "Performance": 62.944275196750446
+    "Preis": 152.971,
+    "Performance": 61.81243124312431
   },
   {
     "_id": {
       "$oid": "3b532897a8e1ca04511bb402"
     },
     "Datum": "08.12.2026",
-    "Preis": 153.111,
-    "Performance": 61.960522975374445
+    "Preis": 152.186,
+    "Performance": 60.98205974443599
   },
   {
     "_id": {
       "$oid": "07b23abc8f1fc38c21e0fa10"
     },
     "Datum": "09.12.2026",
-    "Preis": 153.111,
-    "Performance": 61.960522975374445
+    "Preis": 152.906,
+    "Performance": 61.74367436743675
   },
   {
     "_id": {
       "$oid": "ee37d0436fdaa2fb5e8967d5"
     },
     "Datum": "10.12.2026",
-    "Preis": 153.738,
-    "Performance": 62.62376237623762
+    "Preis": 152.65,
+    "Performance": 61.472878057036475
   },
   {
     "_id": {
       "$oid": "7469cabf5a0f36b3163b5b7d"
     },
     "Datum": "11.12.2026",
-    "Preis": 152.024,
-    "Performance": 60.81069645426081
+    "Preis": 151.009,
+    "Performance": 59.73703139544722
   },
   {
     "_id": {
       "$oid": "527d25b44722f22a1faf7d4a"
     },
     "Datum": "14.12.2026",
-    "Preis": 151.58,
-    "Performance": 60.34103410341035
+    "Preis": 150.414,
+    "Performance": 59.10764153338409
   },
   {
     "_id": {
       "$oid": "ee7c4b22d2cbc023cde09d72"
     },
     "Datum": "15.12.2026",
-    "Preis": 150.582,
-    "Performance": 59.285351612084284
+    "Preis": 149.484,
+    "Performance": 58.123889312008124
   },
   {
     "_id": {
       "$oid": "ae2d8194c443994ab88a9535"
     },
     "Datum": "16.12.2026",
-    "Preis": 148.601,
-    "Performance": 57.18985360074469
+    "Preis": 147.694,
+    "Performance": 56.23043073538122
   },
   {
     "_id": {
       "$oid": "6d0fc9aec566e2629ff5b403"
     },
     "Datum": "17.12.2026",
-    "Preis": 148.601,
-    "Performance": 57.18985360074469
+    "Preis": 148.894,
+    "Performance": 57.4997884403825
   },
   {
     "_id": {
       "$oid": "4f360d4b5c977e5508c33526"
     },
     "Datum": "18.12.2026",
-    "Preis": 149.709,
-    "Performance": 58.361893881695856
+    "Preis": 149.85,
+    "Performance": 58.5110434120335
   },
   {
     "_id": {
       "$oid": "ca8b35fb0a1ae33f9ed1a01d"
     },
     "Datum": "21.12.2026",
-    "Preis": 152.089,
-    "Performance": 60.879453329948376
+    "Preis": 152.629,
+    "Performance": 61.45066429719894
   },
   {
     "_id": {
       "$oid": "f6d0fc04a7e76a8f1d5f4698"
     },
     "Datum": "22.12.2026",
-    "Preis": 153,
-    "Performance": 61.843107387661846
+    "Preis": 152.305,
+    "Performance": 61.10793771684862
   },
   {
     "_id": {
       "$oid": "52a432dbd4903a99a8c706ac"
     },
     "Datum": "23.12.2026",
-    "Preis": 153.037,
-    "Performance": 61.88224591689938
+    "Preis": 153.218,
+    "Performance": 62.07370737073706
   }
 ]
